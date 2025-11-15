@@ -147,7 +147,7 @@ This project is open source and available under the MIT License.
 - Base Model: EfficientNetV2 by Google Research
 - Framework: PyTorch
 
-## 📧 Contact
+## Contact
 
 For questions or collaboration opportunities, please open an issue in this repository or email us at theansh63@gmail.com.
 
